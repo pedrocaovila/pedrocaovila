@@ -11,7 +11,7 @@ I'm a data scientist who love's to explore the "what's" and "who's" of marketing
 Currently, I apply my skills in the **construction materials sector**, analyzing sales data and optimizing commercial strategies. I specialize in leveraging data to uncover the "why" behind business growth and automating processes to drive smarter decisions.
 
 * 📊 **Business Intelligence:** Transforming raw data into actionable insights using **Power BI** and **DAX**.
-* 🐍 **Data Engineering:** Automating ETL processes and cleaning datasets with **Python** (Pandas, NumPy,Matplotlib).
+* 🐍 **Data Engineering:** Automating ETL processes and cleaning datasets with **Python** (Pandas, NumPy, Matplotlib).
 * 🚀 **Growth Analysis:** Investigating KPIs to understand market trends and sales performance.
 
 ---
